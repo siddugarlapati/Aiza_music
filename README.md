@@ -7,10 +7,6 @@
 
 All in one song finder with high-quality songs, albums, playlists, and more from different api's.
 
-## 📚 Documentation
-
-Check out the [API documentation](https://saavn.dev/docs) for detailed information on how to use the API.
-
 ## 🔌 Running Locally
 
 > [!NOTE]
